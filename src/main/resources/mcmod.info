@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "silentclient",
+    "name": "SilentClient",
+    "description": "A lightweight Forge 1.8.9 utility client base.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["SilentClient"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
